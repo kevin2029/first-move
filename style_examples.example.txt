@@ -1,0 +1,4 @@
+# Put your own openers here, one per line. Lines starting with # are ignored.
+# The more real examples you add (5-15 is good), the more it sounds like you.
+# Replace the placeholder below with your own:
+PLACEHOLDER - replace this line with an opener you've actually sent
