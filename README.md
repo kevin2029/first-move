@@ -1,4 +1,4 @@
-# hinge-opener
+# first-move
 
 Drafts a one-sentence Hinge opener in your own style for the profile open in BlueStacks Air.
 It scrolls the profile with adb, screenshots it (up to 8, stops at the bottom), and asks a **local** vision model (`qwen3-vl:4b-instruct` via Ollama) for one opener based on your examples. Nothing leaves your Mac, and there's no API key or cost.
@@ -25,7 +25,7 @@ It **never taps Send or messages anyone**. The opener is copied to your clipboar
 ## Use
 
 ```bash
-source .venv/bin/activate && python hinge_opener.py
+source .venv/bin/activate && python first_move.py
 ```
 
 This opens the **control window**:
@@ -41,7 +41,7 @@ This opens the **control window**:
 
 The script starts Ollama itself if it isn't running. Start each profile scrolled to the top.
 
-Terminal-only modes: `python hinge_opener.py --cli` (hotkey, no window) and `python hinge_opener.py --once` (capture once and exit).
+Terminal-only modes: `python first_move.py --cli` (hotkey, no window) and `python first_move.py --once` (capture once and exit).
 
 **Hotkey permission:** the first time, macOS will ask to allow your terminal app under System Settings → Privacy & Security → **Accessibility** (and possibly **Input Monitoring**). Allow it and restart the terminal.
 

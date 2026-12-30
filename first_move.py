@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""hinge-opener: draft a one-sentence Hinge opener in your own style, using a local model.
+"""first-move: draft a one-sentence Hinge opener in your own style, using a local model.
 
 Run it to open a control window: start/stop the hotkey, capture, regenerate, copy, and
 tune settings. The tool scrolls the profile open in BlueStacks with adb, takes
@@ -7,9 +7,9 @@ screenshots, and asks a local vision model (Ollama) for one opener. Nothing leav
 "Put in Hinge" taps a random ♥, then types the opener into its comment box. It never taps Send:
 you read it, edit it, and send it yourself.
 
-    python hinge_opener.py          control window
-    python hinge_opener.py --cli    terminal only, hotkey
-    python hinge_opener.py --once   capture the current profile once and exit
+    python first_move.py          control window
+    python first_move.py --cli    terminal only, hotkey
+    python first_move.py --once   capture the current profile once and exit
 """
 
 import base64
@@ -968,7 +968,7 @@ def run_gui():
         ensure_ollama()
     except SetupError as e:
         api.status, api.status_kind = str(e), "err"
-    api._window = webview.create_window("hinge-opener", html=HTML, js_api=api,
+    api._window = webview.create_window("first-move", html=HTML, js_api=api,
                                        width=440, height=860, min_size=(380, 600))
     webview.start()
     if api._listener:
