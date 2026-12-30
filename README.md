@@ -69,3 +69,7 @@ Terminal-only modes: `python hinge_opener.py --cli` (hotkey, no window) and `pyt
 ## Contributing
 
 Fork the repo, push to a branch on your fork and open a pull request. Collaborators can push branches to this repo directly.
+
+## License
+
+[MIT](LICENSE)
